@@ -115,7 +115,7 @@ namespace PFM.Api.Extensions
             where TCache : class, TICache
         {
             services
-                .AddRefitClient<TApi>(refitSettings)
+                .AddRefitGeneratedClient<TApi>(refitSettings)
                 .ConfigureHttpClient(c => c.BaseAddress = new Uri(endpointUrl))
                 .ConfigurePrimaryHttpMessageHandler(httpClientHandler)
                 .AddHttpMessageHandler<AuthHeaderHandler>();
