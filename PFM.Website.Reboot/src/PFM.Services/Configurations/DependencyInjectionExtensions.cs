@@ -106,7 +106,7 @@ public static class DependencyInjectionExtensions
             where T : class
         {
             services
-               .AddRefitClient<T>(refitSettings)
+               .AddRefitGeneratedClient<T>(refitSettings)
                .ConfigureHttpClient(c => c.BaseAddress = new Uri(baseUrl))
                .ConfigurePrimaryHttpMessageHandler(httpClientHandler)
                .AddHttpMessageHandler<AuthHeaderHandler>();

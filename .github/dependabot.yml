@@ -18,6 +18,7 @@ updates:
   - package-ecosystem: "nuget" 
     directories: 
       - "/*/" 
+      - "/PFM.Website.Reboot/test/PFM.Website.UnitTests"
     schedule:
       interval: "weekly"
     ignore:

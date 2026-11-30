@@ -58,6 +58,8 @@ jobs:
         run: dotnet restore
       - name: Build
         run: dotnet build --configuration Release --no-restore
+      - name: Test website services
+        run: dotnet test test/PFM.Website.UnitTests/PFM.Website.UnitTests.csproj --configuration Release
       - name: Set up Node.js
         uses: actions/setup-node@v4
         with:
